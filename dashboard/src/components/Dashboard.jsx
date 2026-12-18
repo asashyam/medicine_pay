@@ -13,8 +13,8 @@ const Dashboard = () => {
     const fetchAppointments = async () => {
       try {
         const { data } = await axios.get(
-          "http://localhost:4000/api/v1/appointment/getall",
-          { withCredentials: true }
+          "https://medicine-pay-p2ns.vercel.app/api/v1/appointment/getall",
+          { withCredentials: true },
         );
         setAppointments(data.appointments);
       } catch (error) {
@@ -27,9 +27,9 @@ const Dashboard = () => {
   const handleUpdateStatus = async (appointmentId, status) => {
     try {
       const { data } = await axios.put(
-        `http://localhost:4000/api/v1/appointment/update/${appointmentId}`,
+        `https://medicine-pay-p2ns.vercel.app/api/v1/appointment/update/${appointmentId}`,
         { status },
-        { withCredentials: true }
+        { withCredentials: true },
       );
       setAppointments((prevAppointments) =>
         prevAppointments.map((appointment) =>
