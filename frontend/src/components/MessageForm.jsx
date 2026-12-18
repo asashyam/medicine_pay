@@ -14,7 +14,7 @@ const MessageForm = () => {
     try {
       await axios
         .post(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/message/send",
+          "https://medicine-pay-ttao.vercel.app/api/v1/message/send",
           { firstName, lastName, email, phone, message },
           {
             withCredentials: true,

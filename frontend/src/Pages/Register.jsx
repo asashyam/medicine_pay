@@ -23,7 +23,7 @@ const Register = () => {
     try {
       await axios
         .post(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/user/patient/register",
+          "https://medicine-pay-ttao.vercel.app/api/v1/user/patient/register",
           { firstName, lastName, email, phone, nic, dob, gender, password },
           {
             withCredentials: true,

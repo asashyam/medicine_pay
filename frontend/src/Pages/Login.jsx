@@ -18,7 +18,7 @@ const Login = () => {
     try {
       await axios
         .post(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/user/login",
+          "https://medicine-pay-ttao.vercel.app/api/v1/user/login",
           { email, password, confirmPassword, role: "Patient" },
           {
             withCredentials: true,

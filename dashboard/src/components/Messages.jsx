@@ -11,7 +11,7 @@ const Messages = () => {
     const fetchMessages = async () => {
       try {
         const { data } = await axios.get(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/message/getall",
+          "https://medicine-pay-ttao.vercel.app/api/v1/message/getall",
           { withCredentials: true },
         );
         setMessages(data.messages);

@@ -23,7 +23,7 @@ const AddNewAdmin = () => {
     try {
       await axios
         .post(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/user/admin/addnew",
+          "https://medicine-pay-ttao.vercel.app/api/v1/user/admin/addnew",
           { firstName, lastName, email, phone, nic, dob, gender, password },
           {
             withCredentials: true,

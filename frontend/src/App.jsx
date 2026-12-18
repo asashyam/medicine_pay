@@ -20,7 +20,7 @@ const App = () => {
     const fetchUser = async () => {
       try {
         const response = await axios.get(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/user/patient/me",
+          "https://medicine-pay-ttao.vercel.app/api/v1/user/patient/me",
           {
             withCredentials: true,
           },

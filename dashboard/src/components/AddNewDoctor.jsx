@@ -59,7 +59,7 @@ const AddNewDoctor = () => {
       formData.append("docAvatar", docAvatar);
       await axios
         .post(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/user/doctor/addnew",
+          "https://medicine-pay-ttao.vercel.app/api/v1/user/doctor/addnew",
           formData,
           {
             withCredentials: true,

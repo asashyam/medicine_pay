@@ -13,7 +13,7 @@ const Dashboard = () => {
     const fetchAppointments = async () => {
       try {
         const { data } = await axios.get(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/appointment/getall",
+          "https://medicine-pay-ttao.vercel.app/api/v1/appointment/getall",
           { withCredentials: true },
         );
         setAppointments(data.appointments);
@@ -27,7 +27,7 @@ const Dashboard = () => {
   const handleUpdateStatus = async (appointmentId, status) => {
     try {
       const { data } = await axios.put(
-        `https://medicine-pay-p2ns.vercel.app/api/v1/appointment/update/${appointmentId}`,
+        `https://medicine-pay-ttao.vercel.app/api/v1/appointment/update/${appointmentId}`,
         { status },
         { withCredentials: true },
       );

@@ -11,7 +11,7 @@ const Doctors = () => {
     const fetchDoctors = async () => {
       try {
         const { data } = await axios.get(
-          "https://medicine-pay-p2ns.vercel.app/api/v1/user/doctors",
+          "https://medicine-pay-ttao.vercel.app/api/v1/user/doctors",
           { withCredentials: true },
         );
         setDoctors(data.doctors);
