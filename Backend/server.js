@@ -1,5 +1,9 @@
 import dotenv from "dotenv";
 
+import connectDB from "./config/dbConnection.js";
+
+await connectDB();
+
 // dotenv.config({ path: "./config/.env" });
 
 if (process.env.NODE_ENV !== "production") {
